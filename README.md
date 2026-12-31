@@ -12,6 +12,7 @@ Informatica – Data Analysis student at the Università degli Studi di Messina.
 ## Featured projects
 
 - **[Aeolian Shield](https://github.com/TalhaMansoor1/aeolian-shield)** — volcanic-island evacuation & shelter coordination simulator: Leaflet live map, custom policy DSL, Dijkstra routing, auth/RBAC, 241 tests, Docker/CI.
+- **[HiveMind](https://github.com/TalhaMansoor1/hivemind)** — living apiary simulator in Java: individual bee agents, pheromone/waggle communication, generics, threads, Swing GUI, 37 tests.
 - **[CampusFlow](https://github.com/TalhaMansoor1/campusflow)** — university study-space & resource booking platform with conflict detection, waitlists, REST API and CLI.
 
 ## Work with me
