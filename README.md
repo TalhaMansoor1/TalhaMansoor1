@@ -15,6 +15,8 @@ Informatica – Data Analysis student at the Università degli Studi di Messina.
 - **[HiveMind](https://github.com/TalhaMansoor1/hivemind)** — living apiary simulator in Java: individual bee agents, pheromone/waggle communication, generics, threads, Swing GUI, 37 tests.
 - **[CampusFlow](https://github.com/TalhaMansoor1/campusflow)** — university study-space & resource booking platform with conflict detection, waitlists, REST API and CLI.
 
+- **[VisionAI Sign Alphabet](https://github.com/TalhaMansoor1/visionai-sign-alphabet)** — sign the ASL alphabet A–Z to your webcam, build English sentences letter by letter, get Urdu translation below; Flask + MediaPipe hand tracking, air writing, MobileNetV2/YOLO.
+
 ## Work with me
 
 - Fiverr: [talhamansoor02](https://www.fiverr.com/talhamansoor02) — Shopify seller since 2022, five-star reviews
